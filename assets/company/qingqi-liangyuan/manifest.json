@@ -1,0 +1,56 @@
+{
+  "brand": "QINOUS 清启量元",
+  "source_filename": "清启量元PPT模板.pptx",
+  "added_on": "2026-12-08",
+  "activation": "Explicit request for company elements or the QINOUS / 清启量元 template; cover use only unless the user requests broader branding.",
+  "slide_count": 1,
+  "slide_size_inches": {
+    "width": 13.333333,
+    "height": 7.5
+  },
+  "source_colors": {
+    "background": "#0B1228",
+    "primary_text": "#F1F5F9",
+    "accent_text": "#38BDF8",
+    "footer_text": "#A6B5D0"
+  },
+  "source_text": [
+    "QUANTUM INTELLIGENCE",
+    "QINOUS",
+    "QINOUS  清启量元"
+  ],
+  "logo": {
+    "file": "logo.png",
+    "source_part": "ppt/media/image1.png",
+    "width_px": 642,
+    "height_px": 598,
+    "mode": "RGBA",
+    "aspect_ratio": 1.0735785953177257,
+    "usage": "Use original image without redrawing, cropping, or recoloring. Fit with aspect ratio preserved."
+  },
+  "source_logo_frame_inches": {
+    "left": 9.635417,
+    "top": 2.291667,
+    "width": 2.604167,
+    "height": 2.604167
+  },
+  "source_fonts": [
+    "Noto Sans CJK SC",
+    "Arial"
+  ],
+  "files": {
+    "cover-template.pptx": {
+      "sha256": "ea72daadcdc4635f947520ee2bea39ee51e3c493a73f9b1f72ba6b0637cf7d6d",
+      "bytes": 101058
+    },
+    "logo.png": {
+      "sha256": "bcb1b2dc34fd0fa6fa7f50fc8e9a173832bc024bcb423235273fba129f98f54b",
+      "bytes": 76506
+    },
+    "preview.png": {
+      "sha256": "11a99dc084ab75ed62b05bd8b8da39855fedb0e6ffb6601610c6d9b763d25156",
+      "bytes": 47166
+    }
+  },
+  "notes": "PPTX is a byte-for-byte retained one-slide source with native text objects and a raster logo, not a complete multi-layout master. Preview is a rendered inspection image, not a slide background."
+}

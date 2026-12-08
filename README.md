@@ -11,14 +11,15 @@
 - 世界模型主题编排与 5 份国外课件的 [来源索引](references/catalog.md)。
 - PDF 下载、校验、预览与本地确认页生成脚本。
 - 原创 [设计参数](references/design-presets.json)，作为后续制作的起点。
+- [清启量元公司元素](references/company-brand.md)：原始单页 PPTX 封面模板、透明 Logo 和预览，明确要求使用公司元素时启用。
 
-当前没有制作可编辑 PPTX 母版。下载的 PDF 用于风格参考，不能直接当作可编辑的 PowerPoint 模板。
+公司素材包含一页可编辑文字的 PPTX 封面，尚不是完整的多版式母版。下载的技术课件 PDF 仍用于风格参考，不能直接当作可编辑的 PowerPoint 模板。
 
 ## 查看与确认
 
 本机已准备好 [.local/REVIEW.md](.local/REVIEW.md)，内含 5 份技术课件和用户提供的 2 份案例，每份有原件入口和 9 页缩略图。原件分别放在 `.local/technical/` 和 `.local/nontechnical/`。
 
-`.local/` 被 Git 忽略，GitHub 上不会显示这个本地链接的目标。公开仓库只包含技能、原创指南、来源信息和脚本，不包含用户案例、提取文本、来源课件或其截图。
+`.local/` 被 Git 忽略，GitHub 上不会显示这个本地链接的目标。此前的用户案例、提取文本、来源课件和截图继续只保留在本地。此次用户明确纳入的公司封面模板、Logo 与预览保存在 `assets/company/qingqi-liangyuan/`，随技能同步。
 
 ## 使用技能
 
@@ -36,6 +37,10 @@ ln -s ../../.agent/ppt_skill .agents/skills/ppt-skill
 > 使用 $ppt-skill，面向工程团队制作 20 分钟世界模型分享，采用简洁风格，重点解释方法与实验。
 
 > 使用 $ppt-skill，面向非技术投资人制作技术项目介绍，参考我提供的案例，采用更精美的视觉，商业数字只使用我提供的数据。
+
+> 使用 $ppt-skill，制作世界模型技术分享，使用公司元素，封面适当加入清启量元 Logo，正文保持简洁。
+
+“使用公司元素”“加入公司 Logo”或“使用清启量元模板”会启用 [公司品牌指南](references/company-brand.md)，默认只在封面按需应用。
 
 若当前会话未重新加载技能，可直接指定仓库中的 `SKILL.md`。这个仓库不依赖机器特定的绝对路径。
 
